@@ -1,10 +1,82 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>刘俊豪的个人博客</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<!-- 页面头部 -->
+<header class="header">
+    <div class="container">
+        <h1>刘俊豪的个人博客</h1>
+        <p>记录学习与生活的点滴</p>
+    </div>
+</header>
 
+<!-- 导航栏 -->
+<nav class="nav">
+    <div class="container">
+        <ul>
+            <li><a href="#" class="active">首页</a></li>
+            <li><a href="#">文章</a></li>
+            <li><a href="#">关于我</a></li>
+            <li><a href="#">留言板</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- 主要内容区 -->
+<main class="main">
+    <div class="container">
+        <!-- 文章列表 -->
+        <div class="articles">
+            <article class="article-card">
+                <h2>我的第一篇博客文章</h2>
+                <p class="date">2026年5月16日</p>
+                <p>这是我在GitHub上发布的第一篇博客，记录了我学习Web开发的过程和心得。通过本次实验，我学会了使用GitHub Pages托管静态网站，掌握了HTML和CSS的基本用法。</p>
+                <!-- 绝对路径引用网络图片 -->
+                <img src="https://picsum.photos/800/400?random=1" alt="网络图片" class="article-img">
+                <a href="#" class="read-more">阅读全文</a>
+            </article>
+
+            <article class="article-card">
+                <h2>相对路径与绝对路径的区别</h2>
+                <p class="date">2026年5月16日</p>
+                <p>在Web开发中，路径的使用非常重要。绝对路径是完整的资源地址，适合引用外部资源；相对路径是相对于当前页面的路径，适合引用项目内部资源。</p>
+                <!-- 相对路径引用本地图片 -->
+                <img src="images/path.png" alt="本地图片" class="article-img">
+                <a href="#" class="read-more">阅读全文</a>
+            </article>
+        </div>
+
+        <!-- 侧边栏 -->
+        <aside class="sidebar">
+            <div class="widget">
+                <h3>关于我</h3>
+                <img src="images/avatar.png" alt="头像" class="avatar">
+                <p>计算机科学与技术专业学生，热爱编程和技术分享。</p>
+            </div>
+
+            <div class="widget">
+                <h3>分类</h3>
+                <ul>
+                    <li><a href="#">Web开发</a></li>
+                    <li><a href="#">Java编程</a></li>
+                    <li><a href="#">学习笔记</a></li>
+                    <li><a href="#">生活随笔</a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+</main>
+
+<!-- 页面底部 -->
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2026 刘俊豪的个人博客 | 基于GitHub Pages搭建</p>
+    </div>
+</footer>
 </body>
 </html>
